@@ -1,20 +1,10 @@
-# Hanzhang Shen — personal website
+# Hanzhang Shen
 
-A static personal academic website for GitHub Pages.
+Static GitHub Pages site at https://hanzhangshen.github.io/ served from main.
 
-## Pages
-- `index.html`: About, research interests, and news
-- `academic.html`: academic activities, research and editorial experience
-- `writing.html`: selected writing
-- `recents.html`: recent observations, plans, and notes
-- `assets/style.css`: responsive styling
-- `assets/portrait.jpg`: supplied portrait, displayed with CSS cropping
+- index.html — About, research interests and news
+- academic.html — Education, conference presentations with expandable abstracts, academic experience
+- writing.html — Writing & Projects. Add a project section when work is ready to share. For each article, use a tag link whose ?tag= value matches the visible text.
+- notes.html and recents.html redirect to News.
 
-## Publish
-Create the public repository `hanzhangshen/hanzhangshen.github.io` and upload these files to its main branch. In Settings → Pages, choose Deploy from a branch, main, / (root). The expected URL is https://hanzhangshen.github.io.
-
-## Preview
-Run `python3 -m http.server 8765` from this directory and open http://localhost:8765. No build or dependencies are required.
-
-## Content notes
-Content reflects information confirmed on November 15, 2026. Update the upcoming Tokyo presentation after it takes place. Writing and Recents intentionally contain no invented entries. No personal phone number or full CV is included.
+Preview locally with python3 -m http.server 8765.
