@@ -38,7 +38,7 @@
 <em>2026 International Conference on Digital Infrastructure and Local High-Quality Development</em>, Guiyang, China
 <details><summary>Abstract</summary>
 <p>Reading Huaguoyuan’s seemingly “magical” urban landscape as an allegory of inland modernization, this paper asks how the legacies of Third Front construction haunt the futures promised by property development and digital infrastructure. It locates the political force of this landscape in the tension between those promises and the socialist past they evoke.</p>
-<a href="guizhou-infrastructure.html">Conference overview</a></details></div></article>
+<p class="meta">I am currently rewriting and expanding this paper.</p></details></div></article>
 </section>
 <section><h2>Academic Experience</h2>
 <article class="entry"><span>Oct 2026–Present</span><div><h3>Research Assistant, Critical Algorithm Studies</h3>
@@ -49,6 +49,15 @@ Research Center for National Identity and Ethnic Relations, Zhejiang University
 <p>I select recent publications in ethnic and racial studies, translate and synthesize scholarly reviews, and compile bibliographies for <em>Overseas Ethnic Studies Updates</em>.</p></div></article>
 </section>
 </main>
+<script>
+function revealGuizhouAbstract() {
+  if (location.hash === '#guizhou') {
+    document.querySelector('#guizhou details').open = true;
+  }
+}
+revealGuizhouAbstract();
+window.addEventListener('hashchange', revealGuizhouAbstract);
+</script>
 <footer lang="en"><span>© Hanzhang Shen</span><a href="https://github.com/hanzhangshen">GitHub</a></footer>
 </div>
 </body>
